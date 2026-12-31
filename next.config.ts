@@ -6,6 +6,7 @@ const apiBaseUrl = (process.env.API_BASE_URL ?? "http://localhost:8000").replace
 const codespacesHost = "*.app.github.dev";
 
 const nextConfig: NextConfig = {
+  output: "standalone",
   allowedDevOrigins: [codespacesHost],
   experimental: {
     serverActions: { allowedOrigins: [codespacesHost, "localhost:3000"] },
