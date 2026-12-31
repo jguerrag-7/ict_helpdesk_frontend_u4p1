@@ -1,22 +1,13 @@
 {
   "name": "Mesa de Ayuda TI · Frontend U4-P1",
-  "image": "mcr.microsoft.com/devcontainers/typescript-node:24",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:24-bookworm",
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "moby": false
+    }
   },
   "forwardPorts": [
     3000,
     8000
-  ],
-  "customizations": {
-    "codespaces": {
-      "repositories": {
-        "jguerrag-7/ict_helpdesk_backend_u4p1": {
-          "permissions": {
-            "contents": "read"
-          }
-        }
-      }
-    }
-  }
+  ]
 }
